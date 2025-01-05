@@ -1,4 +1,4 @@
-## [🏘️ 룸핏](https://github.com/Room-Fit/frontend/wiki/%F0%9F%8F%98%EF%B8%8F-RoomFit-%EB%A3%B8%ED%95%8F)
+## [🏘️ RoomFit 룸핏](https://github.com/Room-Fit/frontend/wiki/%F0%9F%8F%98%EF%B8%8F-RoomFit-%EB%A3%B8%ED%95%8F)
 
 ### ⚙️ 기획 문서
 
